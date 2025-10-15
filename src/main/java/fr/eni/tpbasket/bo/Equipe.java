@@ -11,6 +11,9 @@ public class Equipe {
         this.nom = nom;
     }
 
+    public Equipe() {
+    }
+
     public int getNoEquipe() {
         return noEquipe;
     }
