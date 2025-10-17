@@ -1,4 +1,7 @@
 package fr.eni.tpbasket.dto;
 
-public record EquipeDTO(String nom) {
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
+
+public record EquipeDTO(@NotBlank @Size(max = 30) String nom) {
 }

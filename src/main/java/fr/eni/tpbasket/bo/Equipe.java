@@ -1,17 +1,20 @@
 package fr.eni.tpbasket.bo;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 public class Equipe {
     private int noEquipe;
     private String nom;
+    private List<Joueur> joueurs = new ArrayList<>();
+
+    public Equipe() {
+    }
 
     public Equipe(int noEquipe, String nom) {
         this.noEquipe = noEquipe;
         this.nom = nom;
-    }
-
-    public Equipe() {
     }
 
     public int getNoEquipe() {
@@ -28,6 +31,14 @@ public class Equipe {
 
     public void setNom(String nom) {
         this.nom = nom;
+    }
+
+    public List<Joueur> getJoueurs() {
+        return joueurs;
+    }
+
+    public void setJoueurs(List<Joueur> joueurs) {
+        this.joueurs = joueurs;
     }
 
     @Override
@@ -49,3 +60,4 @@ public class Equipe {
                 '}';
     }
 }
+
